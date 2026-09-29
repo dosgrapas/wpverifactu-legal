@@ -1,5 +1,5 @@
 # Términos y condiciones
-v.1.0.1
+v.1.0.2
 
 ## 1. Identificación de las partes
 El presente documento establece los términos y condiciones generales que regulan el acceso, uso y contratación de los servicios prestados a través de la plataforma wpverifactu.com, desarrollada y operada por Dosgrapas S.L., con CIF B66970419 y domicilio en Carrer Zamora 95, SA1, 08018 Barcelona (en adelante, la Empresa).
@@ -63,8 +63,8 @@ La Empresa se compromete a no divulgar ninguna información confidencial, comerc
 
 ## 10. Protección de datos
 Los datos personales y fiscales del Usuario serán tratados por la Empresa de acuerdo con el Reglamento General de Protección de Datos (RGPD) y la legislación española vigente. El Usuario puede ejercer en todo momento sus derechos de acceso, rectificación, supresión, limitación y portabilidad contactando con la Empresa a través del correo electrónico indicado en la plataforma.
-La Empresa actúa como encargada del tratamiento de datos personales del Usuario, limitándose el tratamiento a la finalidad de generación y gestión de facturas Verifactu.
-El Usuario autoriza expresamente a la Empresa a ceder sus datos fiscales y de facturación a la API Verifactu de terceros, necesaria para la generación de las facturas electrónicas conforme al sistema Verifactu. Esta cesión es imprescindible para la prestación del servicio y está limitada exclusivamente a la finalidad de generación y validación de facturas.
+Respecto a los datos personales de los clientes finales del Usuario contenidos en los pedidos y facturas, el Usuario actúa como responsable del tratamiento y la Empresa como encargada del tratamiento, limitándose el tratamiento a la finalidad de generación, registro, remisión y conservación de facturas Verifactu. Este tratamiento se rige por el Contrato de encargo del tratamiento incluido como Anexo I, que el Usuario acepta junto con los presentes términos.
+El Usuario autoriza a la Empresa a comunicar los datos fiscales y de facturación a la API Verifactu de terceros, necesaria para la generación de las facturas electrónicas conforme al sistema Verifactu. Esta comunicación es imprescindible para la prestación del servicio y está limitada exclusivamente a la finalidad de generación y validación de facturas.
 Los datos del Usuario se almacenan en una infraestructura cloud de alta disponibilidad y seguridad que cumple con los estándares internacionales de protección de datos (ISO 27001). Esta infraestructura cuenta con cifrado de datos en tránsito y en reposo, copias de seguridad automáticas diarias, replicación geográfica para garantizar la continuidad del servicio, y controles de acceso basados en roles. Los servidores están ubicados en la Unión Europea, garantizando el cumplimiento del RGPD.
 La Empresa conservará las facturas generadas y los datos asociados durante un período mínimo de 4 años desde su emisión, conforme a las obligaciones legales establecidas por la normativa fiscal española. Transcurrido este período, los datos podrán ser eliminados, salvo que el Usuario solicite expresamente su conservación por un período adicional o exista obligación legal de mantenerlos por más tiempo.
 La Empresa garantiza el cumplimiento de todas las normativas aplicables en materia de protección de datos personales, implementando las medidas técnicas y organizativas necesarias para garantizar la seguridad, confidencialidad e integridad de la información tratada.
@@ -83,3 +83,58 @@ Para contactar con la Empresa, el Usuario podrá utilizar los canales indicados 
 
 ## 14. Legislación aplicable y jurisdicción
 Este contrato se regirá por la legislación española. Cualquier controversia que pudiera derivarse de su interpretación o cumplimiento será sometida a los juzgados y tribunales de Barcelona, salvo disposición legal en contrario.
+
+## Anexo I. Contrato de encargo del tratamiento
+El presente anexo se formaliza en cumplimiento del artículo 28 del Reglamento (UE) 2016/679 (RGPD) y del artículo 33 de la Ley Orgánica 3/2018 (LOPDGDD), y forma parte inseparable de los términos y condiciones. En él, el Usuario actúa como **Responsable del tratamiento** y la Empresa como **Encargada del tratamiento**.
+
+### I.1. Objeto, naturaleza y finalidad
+La Empresa tratará los datos personales por cuenta del Usuario únicamente para prestar el servicio descrito en la sección 2: recepción de los pedidos de WooCommerce o del formulario web, generación de los registros de facturación y facturas Verifactu, su remisión a la Agencia Tributaria, y su almacenamiento y puesta a disposición del Usuario. Las operaciones de tratamiento comprenden la recogida, registro, estructuración, conservación, consulta, comunicación por transmisión, bloqueo y supresión.
+
+### I.2. Duración
+El encargo tendrá la misma duración que la relación contractual entre el Usuario y la Empresa, sin perjuicio de lo dispuesto en el apartado I.9 respecto a los datos que deban conservarse tras su finalización.
+
+### I.3. Categorías de interesados y de datos
+- **Interesados:** clientes finales del Usuario (compradores de su tienda y destinatarios de sus facturas) y, en su caso, personas de contacto del propio Usuario.
+- **Datos:** identificativos (nombre y apellidos o razón social, NIF/NIE u otro identificador fiscal), de contacto (dirección postal, correo electrónico, teléfono) y de transacción (número de pedido, fecha, conceptos, importes, impuestos aplicados).
+No se tratarán categorías especiales de datos. El Usuario se compromete a no incluir este tipo de datos en los pedidos o facturas enviados a la plataforma.
+
+### I.4. Obligaciones del Usuario (Responsable)
+El Usuario se compromete a:
+- Disponer de una base de legitimación válida para el tratamiento de los datos de sus clientes e informarles de que sus datos se tratan a través de proveedores tecnológicos para la gestión de la facturación.
+- Facilitar a la Empresa únicamente los datos necesarios para la prestación del servicio, y que estos sean exactos y estén actualizados.
+- Impartir las instrucciones de tratamiento, que se entienden documentadas en los presentes términos y en la configuración que el Usuario realice en la plataforma.
+- Supervisar el tratamiento y atender las solicitudes de ejercicio de derechos de sus clientes.
+
+### I.5. Obligaciones de la Empresa (Encargada)
+La Empresa se compromete a:
+- Tratar los datos únicamente siguiendo las instrucciones documentadas del Usuario y para la finalidad indicada, informando inmediatamente al Usuario si considera que alguna instrucción infringe la normativa de protección de datos. No se considerará instrucción contraria la comunicación de datos a la Agencia Tributaria exigida por la normativa Verifactu.
+- No utilizar los datos para fines propios ni comunicarlos a terceros, salvo a los subencargados autorizados conforme al apartado I.6 o cuando lo exija la ley.
+- Garantizar que las personas autorizadas para tratar los datos se han comprometido a respetar su confidencialidad.
+- Aplicar las medidas de seguridad descritas en el apartado I.7.
+- Asistir al Usuario, en la medida de lo posible, en la atención de los derechos de los interesados, en la realización de evaluaciones de impacto y consultas previas, y en el cumplimiento de sus obligaciones de seguridad.
+- Llevar, por escrito, un registro de las actividades de tratamiento efectuadas por cuenta del Usuario.
+- Poner a disposición del Usuario la información necesaria para demostrar el cumplimiento de este anexo y permitir y contribuir a las auditorías razonables que el Usuario solicite, con un preaviso mínimo de 30 días y a su cargo, sin que puedan comprometer la seguridad de la plataforma ni los datos de otros usuarios.
+
+### I.6. Subencargados del tratamiento
+El Usuario otorga una autorización general a la Empresa para recurrir a subencargados en las siguientes categorías, necesarias para la prestación del servicio:
+- Proveedor de infraestructura cloud y alojamiento de la plataforma (Unión Europea).
+- Proveedor de base de datos gestionada (Unión Europea).
+- Proveedor de la API Verifactu para la generación, firma y remisión de los registros de facturación.
+- Proveedor de envío de correo electrónico transaccional, cuando se utilice para el envío de facturas o notificaciones.
+
+La relación actualizada de subencargados estará a disposición del Usuario en la plataforma o previa solicitud. La Empresa informará al Usuario de cualquier cambio previsto en la incorporación o sustitución de subencargados, pudiendo el Usuario oponerse de forma motivada en un plazo de 15 días; si la oposición impide la prestación del servicio, el Usuario podrá resolver el contrato. La Empresa impondrá a cada subencargado, mediante contrato, las mismas obligaciones de protección de datos establecidas en este anexo, y seguirá siendo responsable ante el Usuario de su cumplimiento.
+
+### I.7. Medidas de seguridad
+La Empresa aplicará las medidas técnicas y organizativas apropiadas conforme al artículo 32 del RGPD, incluyendo como mínimo: cifrado de los datos en tránsito y en reposo, control de acceso basado en roles y autenticación de usuarios, copias de seguridad periódicas y capacidad de restauración, alojamiento en infraestructura con certificación ISO 27001 ubicada en la Unión Europea, y revisión periódica de la eficacia de dichas medidas.
+
+### I.8. Violaciones de seguridad
+La Empresa notificará al Usuario, sin dilación indebida y en un plazo máximo de 48 horas desde que tenga conocimiento, cualquier violación de la seguridad de los datos personales, aportando la información disponible sobre su naturaleza, las categorías y número aproximado de interesados y registros afectados, sus posibles consecuencias y las medidas adoptadas o propuestas. Corresponde al Usuario, como Responsable, notificar en su caso a la Agencia Española de Protección de Datos y a los interesados.
+
+### I.9. Destino de los datos al finalizar el servicio
+A la finalización de la relación contractual, el Usuario podrá descargar sus facturas y registros de facturación desde la plataforma. Dado que la normativa fiscal y Verifactu exige la conservación de los registros de facturación, la Empresa mantendrá los datos debidamente bloqueados durante el plazo de conservación establecido en la sección 10, a disposición exclusiva del Usuario y de las autoridades competentes. Transcurrido dicho plazo, la Empresa suprimirá los datos, salvo que el Usuario solicite expresamente su devolución o conservación adicional, o que exista una obligación legal de mantenerlos.
+
+### I.10. Transferencias internacionales
+La Empresa no realizará transferencias internacionales de datos fuera del Espacio Económico Europeo. Si en el futuro fuese necesario, se informará previamente al Usuario y solo se realizará con las garantías adecuadas previstas en el capítulo V del RGPD.
+
+### I.11. Responsabilidad
+Cada parte responderá de los incumplimientos de la normativa de protección de datos que le sean imputables. Si la Empresa destinase los datos a otra finalidad, los comunicase o los utilizase incumpliendo este anexo, será considerada también responsable del tratamiento, respondiendo de las infracciones en que hubiera incurrido personalmente.
